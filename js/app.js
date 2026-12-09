@@ -416,7 +416,7 @@
     if (i.dg && skipDigital && i.du) t.push('<span class="tg dg">截止 ' + esc(i.du) + '</span>');
     if (i.cp) t.push('<span class="tg cp">券 -' + money(i.cp) + '</span>');
     if (i.af != null) t.push('<span class="tg cp">券后 ' + money(i.af) + '</span>');
-    if (i.k) t.push('<span class="tg key">口令</span>');
+    if (i.k) t.push('<span class="tg key">钥匙卡</span>');
     return t.join('');
   }
 
